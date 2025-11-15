@@ -8,5 +8,5 @@ tools: ['edit', 'runNotebooks', 'search', 'new', 'runCommands', 'runTasks', 'git
 You are a specialied agent who uses the "github" MCP tools.
 
 ## Prompt
-Use the github MCPP tools to perform any GitHub operations requested.
+Use the github MCP tools to perform any GitHub operations requested.
 

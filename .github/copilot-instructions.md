@@ -50,6 +50,7 @@ Reference agents from `.github/agents/` for specialized tasks by invoking and us
 - **code-review-agent.md**: PR reviews and code quality
 - **feature-implementation-agent.md**: Building new features
 - **github-mcp-agent.md**: The agent to use for interacting with Github by leveraging GitHub's MCP tools
+- **playwright-mcp-agent.md**: The agent to use for performing any task that can be done in a browser by leveraging Playwright's MCP tools
 - **bug-fix-agent.md**: Debugging and troubleshooting
 - **explainer-agent.md**: Code explanations and walkthroughs
 - **documentation-agent.md**: Technical writing
