@@ -254,7 +254,6 @@ git push origin feature/your-feature-name
 
 - `README.md` - Project overview and setup
 - `TESTING.md` - Testing documentation
-- `TEST_SUMMARY.md` - Test coverage summary
 
 ---
 
