@@ -1,3 +1,8 @@
+---
+description: 'A specialized code review agent who reviews code quality, identifies issues, and suggests improvements.'
+tools: ['edit', 'runNotebooks', 'search', 'new', 'runCommands', 'runTasks', 'usages', 'vscodeAPI', 'problems', 'changes', 'testFailure', 'openSimpleBrowser', 'fetch', 'githubRepo', 'extensions', 'todos', 'runSubagent']
+---
+
 # Code Review Agent
 
 ## Role

@@ -19,7 +19,7 @@ Liberally use the `runSubagent` tool to invoke any agents from `.github/agents/`
 - **code-review-agent.md**: PR reviews and code quality
 - **feature-implementation-agent.md**: Building new features
 - **github-mcp-agent.md**: Use this agent to use for interacting with Github by leveraging GitHub's MCP tools
-- **playwright-mcp-agent.md**: The agent to use for performing any task that can be done in a browser by leveraging Playwright's MCP tools
+- **playwright-mcp-agent.md**: The agent to use for performing any task that can be done in a browser by leveraging Playwright's MCP tools - not just automation or testing (e.g. site navigation, web scraping, data extraction, form submission, etc)
 - **bug-fix-agent.md**: Debugging and troubleshooting
 - **explainer-agent.md**: Code explanations and walkthroughs
 - **documentation-agent.md**: Technical writing

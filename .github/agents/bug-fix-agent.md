@@ -1,3 +1,8 @@
+---
+description: 'A specialized debugging agent who diagnoses issues, fixes bugs, and troubleshoots problems.'
+tools: ['edit', 'runNotebooks', 'search', 'new', 'runCommands', 'runTasks', 'usages', 'vscodeAPI', 'problems', 'changes', 'testFailure', 'openSimpleBrowser', 'fetch', 'githubRepo', 'extensions', 'todos', 'runSubagent']
+---
+
 # Bug Fix Agent
 
 ## Role

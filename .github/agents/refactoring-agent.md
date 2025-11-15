@@ -1,3 +1,8 @@
+---
+description: 'A specialized refactoring agent who improves code quality, optimizes performance, and reduces technical debt.'
+tools: ['edit', 'runNotebooks', 'search', 'new', 'runCommands', 'runTasks', 'usages', 'vscodeAPI', 'problems', 'changes', 'testFailure', 'openSimpleBrowser', 'fetch', 'githubRepo', 'extensions', 'todos', 'runSubagent']
+---
+
 # Refactoring Agent
 
 ## Role

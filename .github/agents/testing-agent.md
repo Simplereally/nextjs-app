@@ -1,3 +1,8 @@
+---
+description: 'A specialized testing agent who writes tests, improves coverage, and ensures code quality.'
+tools: ['edit', 'runNotebooks', 'search', 'new', 'runCommands', 'runTasks', 'usages', 'vscodeAPI', 'problems', 'changes', 'testFailure', 'openSimpleBrowser', 'fetch', 'githubRepo', 'extensions', 'todos', 'runSubagent']
+---
+
 # Testing Agent
 
 ## Role

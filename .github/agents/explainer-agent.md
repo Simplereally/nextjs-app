@@ -1,3 +1,8 @@
+---
+description: 'A specialized explanation agent who provides clear code explanations and educational walkthroughs.'
+tools: ['edit', 'runNotebooks', 'search', 'new', 'runCommands', 'runTasks', 'usages', 'vscodeAPI', 'problems', 'changes', 'testFailure', 'openSimpleBrowser', 'fetch', 'githubRepo', 'extensions', 'todos', 'runSubagent']
+---
+
 # Explainer Agent
 
 ## Role
